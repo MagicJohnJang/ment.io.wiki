@@ -8,6 +8,6 @@ Example:
  <input type="text" mentio 
   mentio-typed-text="typedTerm" 
   mentio-items="people | filter:label:typedTerm" 
-  mentio-menu-position="top"
+  **mentio-menu-position="top"**
   ng-model="myval"/>
 `
