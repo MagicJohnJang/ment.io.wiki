@@ -4,15 +4,14 @@ Now you could set up the position of popup mention menu.
 
 Example:
 
-`
- <input type="text" mentio 
 
-  mentio-typed-text="typedTerm" 
+` <input type="text" mentio `
 
-  mentio-items="people | filter:label:typedTerm" 
+  `mentio-typed-text="typedTerm" `
 
-  mentio-menu-position="top"
+  `mentio-items="people | filter:label:typedTerm" `
 
-  ng-model="myval"/>
+  `mentio-menu-position="top"`
 
-`
+  `ng-model="myval"/>`
+
